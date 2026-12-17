@@ -9,10 +9,12 @@
 <div style="display: inline_block"  >
 <img align="right" width="200" height="200" style="border-radius:30px;" src="naruto.gif?raw=true" />
 <p> - 👨‍💻 Dev </p>
-<p> - 👨‍🎓 Bacharel em Administração </p>
-<p> - 👨‍🎓 MBA em Gestão de Projetos em TI </p>
-<p> - 🤓 Pós em Engenharia de Software </p>
-<p> - 🎯 Interesse: Java, Spring Boot, HTML, CSS, JavaScript, Angular e Laravel </p>
+<p> - Bacharel em Administração </p>
+<p> - MBA em Gestão de Projetos em TI </p>
+<p> - Pós em Engenharia de Software </p>
+<p> - Pós-graduação em Arquitetura de Negócios Digitais e Análise de Dados </p>
+<p> - 🎯 Interesse: Java, Spring Boot, HTML, CSS, JavaScript, Angular, Laravel com foco na engenharia de tráfego, automações avançadas e escala de operações.
+</p>
   
 </div>
 
